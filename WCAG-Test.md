@@ -11,6 +11,6 @@
 
 ![Schermafbeelding 2023-10-16 114056](https://github.com/smolgeorgie/all-human-wcag-audit/assets/144005439/7c3e70a8-e47f-478a-bf9a-f66c52f734c9)
 
-## Dutch Defence Press Analyse
+## 🔎 Dutch Defence Press Analyse
 
 In de bijbehorende screenshots, komt het sterk naar voren dat 
