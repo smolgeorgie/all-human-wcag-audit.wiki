@@ -16,4 +16,8 @@ In de bijbehorende screenshots, komt het sterk naar voren dat er een aantal elem
 
 De eerste melding gaat over alternatieve teksten bij afbeeldingen. Alternatieve teksten zorgen ervoor dat een blinde dit opgelezen krijgt wanneer de afbeelding ''gelezen'' wordt door een screenreader. Dit geeft namelijk een korte beschrijving waar de afbeelding over gaat. 
 
+De tweede melding gaat over dat er geen namen bij de linken zijn die uitleggen waar de link naartoe gaat. Het wordt gelezen als een >a< element, maar niet wat het inhoud en waar het je naartoe stuurt. 
+
+De derde melding gaat over dat de kleuren wellicht botsen voor mensen die kleurenblind zijn. Het contrast klopt niet. 
+
 
