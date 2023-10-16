@@ -6,11 +6,14 @@
 
 ## 🪖 Dutch Defence Press Test
 
- 
 ![Schermafbeelding 2023-10-16 114025](https://github.com/smolgeorgie/all-human-wcag-audit/assets/144005439/b3bebda2-709b-49bf-a87f-0ffe6435dd29)
 
 ![Schermafbeelding 2023-10-16 114056](https://github.com/smolgeorgie/all-human-wcag-audit/assets/144005439/7c3e70a8-e47f-478a-bf9a-f66c52f734c9)
 
 ## 🔎 Dutch Defence Press Analyse
 
-In de bijbehorende screenshots, komt het sterk naar voren dat 
+In de bijbehorende screenshots, komt het sterk naar voren dat er een aantal elementen mist die de website leesbaar maken, vooral voor toegankelijkheid richting slechtzienden/blinden. 
+
+De eerste melding gaat over alternatieve teksten bij afbeeldingen. Alternatieve teksten zorgen ervoor dat een blinde dit opgelezen krijgt wanneer de afbeelding ''gelezen'' wordt door een screenreader. Dit geeft namelijk een korte beschrijving waar de afbeelding over gaat. 
+
+
