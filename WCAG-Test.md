@@ -38,3 +38,15 @@ De oplossing:
 https://coolors.co
 
 
+# Manual Testing
+
+* Lees de handmatige checks die in het Lighthouse rapport worden genoemd
+* Vergelijk de lijst met de checklist van de A11Y Project checklist. Je zult dan zien dat hier (ongeveer) dezelfde checks staan maar dan anders georganiseerd
+* Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"
+* Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
+* Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
+* Documenteer je bevindingen in de Wiki
+
+## Vergelijking Lighthouse - A11Y 
+
+
