@@ -49,4 +49,7 @@ https://coolors.co
 
 ## 🆚 Vergelijking Lighthouse - A11Y 
 
+## Keyboard Test
+Tijdens de Keyboard Test kwam ik erachter dat de website goed in elkaar zat. Op elke tap liet hij elk kopje en tekstje zien en alles liep in een logische volgorde. 
+
 
