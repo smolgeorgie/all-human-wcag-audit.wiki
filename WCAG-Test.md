@@ -52,7 +52,14 @@ https://coolors.co
 ## Keyboard Test
 Tijdens de Keyboard Test kwam ik erachter dat de website goed in elkaar zat. Op elke tap liet hij elk kopje en tekstje zien en alles liep in een logische volgorde. Ik heb geen gaten gezien of tegengekomen en ook geen problemen verder. 
 
+## Screenreader Test
+De screenreader test liep wat chaotisch. Alle vakjes, waar je ook met je tab overheen gaat, leest hij op, totdat je op main komt. Daar staan er redelijk veel plaatjes zonder een alt-tekst, wat gaat botsen met de screenreader. Het leest het niet op wat het is en waar het naartoe gaat. Het navigeert naar een andere webpagina en/of website, maar vertelt niet dat het bijvoorbeeld klikbaar is en waar het naartoe leidt. 
+
+Dus: de links/images worden niet opgelezen door de screenreader dus voor mensen die screenreaders gebruiken is er een gedeelte van de site dat niet word opgelezen waardoor er veel informatie verloren gaat
+
 ## Interactive Elements, Heading and Landmarks Test
 De website bestaat vooral uit clickable ''images'' die een persoon doorstuurt naar een nieuwe pagina of website van bijvoorbeeld sponsoren. Deze afbeeldingen hebben geen alt tekst, dus een blinde zou niet goed geleid kunnen worden naar de webpagina of website. Het is totaal onzichtbaar. Andere clickable images hebben wel titels, maar is het niet duidelijk dat ze klikbaar zijn. Je ziet wel in de code dat het gelinkt is, maar voor een blinde kan het bijzonder vervelend zijn omdat het twee keer de complete link is. 
 Voor de rest staan de headings niet heel lekker aangegeven, vanwege de hoeveelheid plaatjes. Het is rommelig en onduidelijk.
+De volgorde van headings kloppen, dus de heading hiërarchie klopt.
+Het bevat alleen een nav element en dus kan je niet direct springen naar de main section of footer section voor mensen die screenreaders gebruiken.
 
