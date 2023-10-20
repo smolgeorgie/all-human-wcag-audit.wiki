@@ -53,5 +53,5 @@ https://coolors.co
 Tijdens de Keyboard Test kwam ik erachter dat de website goed in elkaar zat. Op elke tap liet hij elk kopje en tekstje zien en alles liep in een logische volgorde. Ik heb geen gaten gezien of tegengekomen en ook geen problemen verder. 
 
 ## Interactive Elements, Heading and Landmarks Test
-De website bestaat vooral uit clickable ''images'' die een persoon doorstuurt naar een nieuwe pagina of website van bijvoorbeeld sponsoren. Deze afbeeldingen hebben geen alt tekst, dus een blinde zou niet goed geleid kunnen worden naar de webpagina of website. Het is totaal onzichtbaar. 
+De website bestaat vooral uit clickable ''images'' die een persoon doorstuurt naar een nieuwe pagina of website van bijvoorbeeld sponsoren. Deze afbeeldingen hebben geen alt tekst, dus een blinde zou niet goed geleid kunnen worden naar de webpagina of website. Het is totaal onzichtbaar. Andere clickable images hebben wel titels, maar is het niet duidelijk dat ze klikbaar zijn. Je ziet wel in de code dat het gelinkt is, maar voor een blinde kan het bijzonder vervelend zijn omdat het twee keer de complete link is. 
 
