@@ -54,4 +54,5 @@ Tijdens de Keyboard Test kwam ik erachter dat de website goed in elkaar zat. Op 
 
 ## Interactive Elements, Heading and Landmarks Test
 De website bestaat vooral uit clickable ''images'' die een persoon doorstuurt naar een nieuwe pagina of website van bijvoorbeeld sponsoren. Deze afbeeldingen hebben geen alt tekst, dus een blinde zou niet goed geleid kunnen worden naar de webpagina of website. Het is totaal onzichtbaar. Andere clickable images hebben wel titels, maar is het niet duidelijk dat ze klikbaar zijn. Je ziet wel in de code dat het gelinkt is, maar voor een blinde kan het bijzonder vervelend zijn omdat het twee keer de complete link is. 
+Voor de rest staan de headings niet heel lekker aangegeven, vanwege de hoeveelheid plaatjes. Het is rommelig en onduidelijk.
 
