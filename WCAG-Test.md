@@ -53,7 +53,7 @@ https://coolors.co
 Tijdens de Keyboard Test kwam ik erachter dat de website goed in elkaar zat. Op elke tap liet hij elk kopje en tekstje zien en alles liep in een logische volgorde. Ik heb geen gaten gezien of tegengekomen en ook geen problemen verder. 
 
 ## 👓 Screenreader Test
-De screenreader test liep wat chaotisch. Alle vakjes, waar je ook met je tab overheen gaat, leest hij op, totdat je op main komt. Daar staan er redelijk veel plaatjes zonder een alt-tekst, wat gaat botsen met de screenreader. Het leest het niet op wat het is en waar het naartoe gaat. Het navigeert naar een andere webpagina en/of website, maar vertelt niet dat het bijvoorbeeld klikbaar is en waar het naartoe leidt. Het bevat aria labels bij sommige elementen dus dat is een pluspunt.
+De screenreader test liep wat chaotisch. Alle vakjes, waar je ook met je tab overheen gaat, leest hij op, totdat je op main komt. Daar staan er redelijk veel plaatjes zonder een alt-tekst, wat gaat botsen met de screenreader. Het leest het niet op wat het is en waar het naartoe gaat. Het navigeert naar een andere webpagina en/of website, maar vertelt niet dat het bijvoorbeeld klikbaar is en waar het naartoe leidt. Het bevat aria labels bij sommige elementen dus dat is een pluspunt. Voor de rest staat de DOM van de website ook goed. 
 
 Dus: de links/images worden niet opgelezen door de screenreader dus voor mensen die screenreaders gebruiken is er een gedeelte van de site dat niet word opgelezen waardoor er veel informatie verloren gaat
 
