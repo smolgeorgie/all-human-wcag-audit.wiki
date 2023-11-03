@@ -1,6 +1,6 @@
 # Hoe ging de meeting?
 
-
+Onze meeting met de opdrachtgever ging donderdag een stuk beter dan de vorige keer dat wij hem hadden gesproken. Het viel wat kalmer en rustiger. Zo hebben wij onze designs gepresenteerd in Figma, dus geen code, omdat wij niet meer zeker wisten wat hij nou exact wilde. Zo konden we hem meer opties aanbieden. Daarbij heeft hij feedback gegeven. 
 
 ## Feedback Michel 11/2/2023
 
