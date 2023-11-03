@@ -4,4 +4,4 @@ Hier heb ik alle bronnen opgeschreven waar ik mijn informatie vandaan heb gehaal
 
 [Visual Studio Code Copilot](https://visualstudiomagazine.com/articles/2023/10/09/vs-code-1-83.aspx)
 
-[accessible coding](https://tweakers.net/plan/3946/developers-summit-2023-ontwikkelen-als-blinde-en-de-criminele-genesis-market.html)
+[Accessible Coding](https://tweakers.net/plan/3946/developers-summit-2023-ontwikkelen-als-blinde-en-de-criminele-genesis-market.html)
