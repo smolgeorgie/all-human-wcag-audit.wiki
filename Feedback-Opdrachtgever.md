@@ -12,7 +12,7 @@ Onze meeting met de opdrachtgever ging donderdag een stuk beter dan de vorige ke
 * Geen prototype met alle functies! Je moet 1 onderdeel perfect uitwerken.
 * Geen inlog of registreer uitwerken.
 
-## Mijn feedback
+## Mijn ideeën
 
 We moeten ervoor zorgen dat er een betere verdeling komt in wat wij als groep maken. We hebben teveel werk om in code uit te werken en teveel ideeën. Daarbij lijkt het mij handig om 2 onderwerpen samen te combineren naar één geheel en daar allemaal 1 webpagina voor te gaan maken
 
